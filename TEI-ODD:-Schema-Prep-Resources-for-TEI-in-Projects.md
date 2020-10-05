@@ -1,9 +1,9 @@
 ## Resources on What's an ODD and Why and How to Write one:
-Syd Bauman's course materials from DHSI on [TEI Customization](http://www.wwp.neu.edu/outreach/seminars/uvic_advanced_2016/) See especially: TEI Modeling and Constraint (with legos)
+Syd Bauman's course materials from DHSI on [TEI Customization](http://www.wwp.neu.edu/outreach/seminars/uvic_advanced_2016/) See especially: [TEI Modeling and Constraint (with legos)](https://wwp.northeastern.edu/outreach/seminars/uvic_advanced_2016/presentations/tei_classes/tei_architecture_00.xhtml)
 
 * [TEI Roma](https://romabeta.tei-c.org/): an online editor for generating an ODD file by selecting TEI elements and attributes to customize.
 
-* [Getting started writing ODDs](https://wwp.northeastern.edu/outreach/seminars/uvic_advanced_2016/presentations/basic_odd/basic_odd_simple_00.xhtml)
+* [Getting started writing ODDs in TEI](https://wwp.northeastern.edu/outreach/seminars/uvic_advanced_2016/presentations/basic_odd/basic_odd_simple_00.xhtml)
 
 * [List + explanation of ODD elements and attributes](https://wwp.northeastern.edu/outreach/seminars/uvic_advanced_2016/handouts/elementList_odd.xhtml)
 
